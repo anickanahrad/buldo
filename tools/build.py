@@ -460,6 +460,18 @@ def help_page():
 <div style="height:120px"></div>
 </main>'''
 
+# ---------- nové sekce homepage (tools/sekce.py, assets/css/sekce.css, assets/js/sekce.js) ----------
+import sekce
+def build_home(b):
+    a = b.index('<section class="hero"'); e = b.index('</section>', a) + len('</section>')
+    b = b[:a] + sekce.hero_slider(header(True, ""), STAR, REGISTER, marquee()) + b[e:]
+    assert '  <section id="funkce"' in b and '<section class="pricing"' in b and '<section class="articles"' in b
+    b = b.replace('  <section id="funkce"', sekce.statement() + '\n\n  <section id="funkce"', 1)
+    b = b.replace('<section class="pricing"', sekce.steps() + '\n\n' + sekce.audience() + '\n\n<section class="pricing"', 1)
+    b = b.replace('<section class="articles"', sekce.references(LOGOS) + '\n\n<section class="articles"', 1)
+    return b
+home_body = build_home(home_body)
+
 PAGES = {
     "index.html": ("BULDO | Elektronický stavební deník a správa staveb online", "Celá stavba v jedné aplikaci. Stavební deník s elektronickým podpisem, vícepráce, fotky i lidé na jednom místě. Vyzkoušejte BULDO 14 dní zdarma.", home_body, True, ""),
     "clanky.html": ("Články o stavebnictví a stavebním deníku | BULDO", "Praktické informace o vedení stavebního deníku, stavební legislativě a řízení stavebních projektů.", clanky_body, False, "clanky"),
@@ -469,5 +481,9 @@ PAGES = {
 }
 
 for fn, (t, d, b, dark, cur) in PAGES.items():
-    (ROOT / fn).write_text(page(t, d, b, dark, cur), encoding="utf-8")
+    html = page(t, d, b, dark, cur)
+    if fn == "index.html":
+        html = html.replace("</head>", f'<link rel="stylesheet" href="assets/css/sekce.css?v={VER}">\n</head>', 1)
+        html = html.replace("</body>", f'<script src="assets/js/sekce.js?v={VER}" defer></script>\n</body>', 1)
+    (ROOT / fn).write_text(html, encoding="utf-8")
     print("✓", fn)

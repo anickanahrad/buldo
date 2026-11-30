@@ -9,12 +9,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=202611031956">
+<link rel="stylesheet" href="assets/css/style.css?v=202611301611">
+<link rel="stylesheet" href="assets/css/sekce.css?v=202611301611">
 </head>
 <body>
 
-<section class="hero" id="hero" aria-labelledby="hero-title">
-  <video class="hero-video" src="assets/video/herovideo.mp4" data-mobile="assets/video/herovideo-mobil.mp4" poster="assets/img/hero-poster.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+<section class="hero hero-slider" id="hero" aria-roledescription="karusel" aria-label="Úvodní bannery">
   <header class="site-header header-dark">
   <nav class="nav" aria-label="Hlavní menu">
     <a class="nav-logo" href="index.html" aria-label="BULDO, úvodní stránka"><img class="logo-white" src="assets/svg/logo-white.svg" alt="BULDO" width="110" height="27"><img class="logo-alt" src="assets/svg/logo-grey.svg" alt="" width="110" height="27"></a>
@@ -24,13 +24,31 @@
   </nav>
   <div class="mobile-menu" id="mobile-menu"><a href="index.html#funkce">Hlavní funkce</a><a href="index.html#cenik">Ceník</a><a href="clanky.html">Články</a><a href="poradna.html">Poradna</a><a href="kontakt.html">Kontakty</a><a class="btn btn-yellow" href="https://app.buldo.cz/register">Vyzkoušet zdarma</a></div>
 </header>
-  <div class="hero-content">
-    <div class="hero-rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></span><span>5.0</span><span class="sr-only">hodnocení 5 z 5</span></div>
-    <h1 id="hero-title">Celá stavba<br>v jedné aplikaci</h1>
-    <p class="hero-lead">Celá stavba v telefonu. Deník, vícepráce, fotky i lidé na jednom místě.</p>
-    <div class="hero-cta"><a class="btn btn-yellow" href="https://app.buldo.cz/register">Vyzkoušet zdarma</a><a class="btn btn-outline-light" href="#funkce">Jak to funguje?</a></div>
+  <div class="hero-slide is-active" data-slide="0" role="group" aria-roledescription="snímek" aria-label="1 ze 2">
+    <video class="hero-video" src="assets/video/herovideo.mp4" data-mobile="assets/video/herovideo-mobil.mp4" poster="assets/img/hero-poster.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+    <div class="hero-content">
+      <div class="hero-rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFB82F" d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></span><span>5.0</span><span class="sr-only">hodnocení 5 z 5</span></div>
+      <h1 id="hero-title">Celá stavba<br>v jedné aplikaci</h1>
+      <p class="hero-lead">Celá stavba v telefonu. Deník, vícepráce, fotky i lidé na jednom místě.</p>
+      <div class="hero-cta"><a class="btn btn-yellow" href="https://app.buldo.cz/register">Vyzkoušet zdarma</a><a class="btn btn-outline-light" href="#funkce">Jak to funguje?</a></div>
+    </div>
+  </div>
+  <div class="hero-slide hero-buldok" data-slide="1" role="group" aria-roledescription="snímek" aria-label="2 ze 2" aria-hidden="true">
+    <div class="buldok-glow" aria-hidden="true"></div>
+    <div class="buldok-visual" aria-hidden="true">
+      <picture class="buldok-photo"><source media="(max-width: 960px)" srcset="assets/img/buldok-sm.jpg"><img src="assets/img/buldok.jpg" alt="" width="1000" height="908" loading="lazy" decoding="async"></picture>
+    </div>
+    <div class="hero-content">
+      <h2 class="buldok-title">Hlídací pes<br><span>pro váš projekt.</span></h2>
+      <p class="hero-lead">Nepustí jediný zápis, hlídá termíny i vícepráce a nikdy neusne. Vaše stavba je v dobrých tlapách.</p>
+      <div class="hero-cta"><a class="btn btn-yellow" href="https://app.buldo.cz/register">Vyzkoušet zdarma</a><a class="btn btn-outline-light" href="#reference">Kdo už s námi staví</a></div>
+    </div>
   </div>
   <div class="hero-logos"><p>Firmy, které důvěřují aplikaci BULDO:</p><div class="marquee" aria-hidden="true"><div class="marquee-track"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"></div></div></div>
+  <div class="hero-dots" role="tablist" aria-label="Vybrat banner">
+    <button type="button" role="tab" aria-selected="true" aria-label="Banner 1: Celá stavba v jedné aplikaci"><i></i></button>
+    <button type="button" role="tab" aria-selected="false" aria-label="Banner 2: Hlídací pes pro váš projekt"><i></i></button>
+  </div>
 </section>
 
 <section class="stats" aria-label="BULDO v číslech">
@@ -67,6 +85,10 @@
 </section>
 
 <div class="dark">
+<section class="statement" aria-label="BULDO v jedné větě">
+    <div class="statement-sticky"><p class="statement-text"><span class="w">Papírový</span> <span class="w">deník</span> <span class="w">se</span> <span class="w">ztrácí,</span> <span class="w">mokne</span> <span class="w">a</span> <span class="w">nikdo</span> <span class="w">neví,</span> <span class="w">kde</span> <span class="w">zrovna</span> <span class="w">je.</span> <span class="w">S</span> <span class="w">BULDO</span> <span class="w">máte</span> <span class="w">každý</span> <span class="w">zápis,</span> <span class="w">fotku</span> <span class="w">i</span> <span class="w">podpis</span> <span class="w">na</span> <span class="w">jednom</span> <span class="w">místě.</span> <span class="w">Vždy</span> <span class="w">po</span> <span class="w">ruce.</span> <span class="w">Vždy</span> <span class="w">podepsané.</span> <span class="w">Vždy</span> <span class="w">v</span> <span class="w">bezpečí.</span> </p></div>
+  </section>
+
   <section id="funkce" aria-labelledby="funkce-title">
     <h2 class="h-section light" id="funkce-title">Hlavní funkce</h2>
     <div class="features-box">
@@ -122,6 +144,63 @@
   </section>
 </div>
 
+<section class="steps" aria-labelledby="steps-title">
+  <h2 class="h-section" id="steps-title">Začít je snadné</h2>
+  <p class="steps-lead">Tři kroky a vaše první stavba běží v BULDO.</p>
+  <div class="steps-stack"><article class="step" style="--i:0">
+      <div class="step-text"><span class="step-no">01</span><h3>Založte stavbu</h3><p>Název, adresa a máte hotovo. Počasí se do deníku načítá samo podle GPS stavby.</p></div>
+      <div class="step-media" aria-hidden="true"><div class="ui">
+  <p class="ui-title">Nová stavba</p>
+  <label class="ui-field"><span>Název stavby</span><b data-type="Rodinný dům Klínovec"></b></label>
+  <label class="ui-field"><span>Adresa</span><b data-type="Klínovec 12, Loučná pod Klínovcem" data-delay="1500"></b></label>
+  <div class="ui-row ui-pop" style="--d:3.2s"><span class="ui-chip ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>GPS 50,39° N · 12,97° E</span><span class="ui-chip">Počasí se načítá samo</span></div>
+  <span class="ui-btn ui-pop" style="--d:3.8s">Založit stavbu</span>
+</div></div>
+    </article><article class="step" style="--i:1">
+      <div class="step-text"><span class="step-no">02</span><h3>Pozvěte tým</h3><p>Stavbyvedoucí, TDS i investor. Každý vidí jen to, co má, a za neaktivní uživatele neplatíte.</p></div>
+      <div class="step-media" aria-hidden="true"><div class="ui"><p class="ui-title">Uživatelé stavby</p><label class="ui-field ui-invite"><span>Pozvat e-mailem</span><b data-type="m.kral@email.cz"></b></label><div class="ui-person ui-pop" style="--d:1.60s"><span class="ui-av">PN</span><span><b>Petr Novák</b><small>Stavbyvedoucí</small></span><span class="ui-chip ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Připojen</span></div><div class="ui-person ui-pop" style="--d:2.05s"><span class="ui-av">JM</span><span><b>Ing. Jana Malá</b><small>Technický dozor</small></span><span class="ui-chip ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Připojen</span></div><div class="ui-person ui-pop" style="--d:2.50s"><span class="ui-av">MK</span><span><b>Martin Král</b><small>Investor</small></span><span class="ui-chip ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Připojen</span></div></div></div>
+    </article><article class="step" style="--i:2">
+      <div class="step-text"><span class="step-no">03</span><h3>Zapisujte a podepisujte</h3><p>Zápis z telefonu přímo na stavbě, fotky s místem pořízení a kvalifikovaný elektronický podpis.</p></div>
+      <div class="step-media" aria-hidden="true"><div class="ui">
+  <p class="ui-title">Stavební deník · 14. 10.</p>
+  <div class="ui-entry"><span>Provedená práce</span><b data-type="Betonáž základů dokončena, 4 pracovníci."></b></div>
+  <div class="ui-row ui-pop" style="--d:2.4s"><span class="ui-chip">14 °C · polojasno</span><span class="ui-thumbs"><i></i><i></i><i></i><em>+3</em></span></div>
+  <div class="ui-sign ui-pop" style="--d:3s"><svg viewBox="0 0 220 56" aria-hidden="true"><path d="M6 40c14-22 22-30 28-24s-10 26 0 26 18-30 26-28-2 22 8 22 14-18 22-18 4 14 14 14 16-12 30-14 40 4 74-2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="ui-chip ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Podepsáno kvalifikovaným podpisem</span></div>
+</div></div>
+    </article></div>
+</section>
+
+<section class="who" aria-labelledby="who-title">
+  <div class="who-sticky">
+    <div class="who-head"><h2 class="h-section" id="who-title">Pro koho je BULDO</h2><p>Od jednoho řemeslníka po firmu se stovkou lidí.</p><div class="who-progress" aria-hidden="true"><i></i></div></div>
+    <div class="who-viewport"><div class="who-track"><article class="aud c-white">
+      <div class="aud-media" aria-hidden="true"><div class="mini"><div class="m-head">Moje stavby <span class="m-pill">12 aktivních</span></div><div class="m-row m-pop" style="--d:0.2s"><span>RD Klínovec</span><em>72 %</em><i class="m-bar"><b style="--w:72%"></b></i></div><div class="m-row m-pop" style="--d:0.35s"><span>Rezidence Park</span><em>45 %</em><i class="m-bar"><b style="--w:45%"></b></i></div><div class="m-row m-pop" style="--d:0.5s"><span>Hala Kladno</span><em>90 %</em><i class="m-bar"><b style="--w:90%"></b></i></div></div></div>
+      <h3>Stavební firmy</h3><p>Desítky staveb, jeden přehled. Deníky, vícepráce i lidé pod kontrolou.</p>
+      <ul><li>Stavební deník</li><li>Vícepráce</li><li>Timeline</li></ul>
+    </article><article class="aud c-yellow">
+      <div class="aud-media" aria-hidden="true"><div class="mini"><div class="m-head">Dnes, 14:20 <span class="m-pill">Koupelna</span></div><div class="m-chk m-pop done" style="--d:0.2s"><span class="m-box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Obklad stěn hotový</div><div class="m-chk m-pop done" style="--d:0.4s"><span class="m-box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Silikon u vany</div><div class="m-chk m-pop" style="--d:0.6s"><span class="m-box"></span>Zítra spárování</div></div></div>
+      <h3>Řemeslníci a živnostníci</h3><p>Deník v telefonu za pár minut denně, bez papírů v autě.</p>
+      <ul><li>Zápis z mobilu</li><li>Fotky s GPS</li><li>Podpis</li></ul>
+    </article><article class="aud c-dark">
+      <div class="aud-media" aria-hidden="true"><div class="mini"><div class="m-head">Čety dnes <span class="m-pill ok">7 / 8 na místě</span></div><div class="m-crew m-pop" style="--d:.2s"><span class="m-avs"><i>JN</i><i>PK</i><i>TS</i><i>MV</i></span><b>Četa A</b><em>Okna, Brno</em></div><div class="m-crew m-pop" style="--d:.4s"><span class="m-avs"><i>LH</i><i>OB</i><i>RD</i></span><b>Četa B</b><em>Fasáda, Zlín</em></div></div></div>
+      <h3>Montážní firmy</h3><p>Montážní deník pro každou četu a okamžitý přehled o hotové práci.</p>
+      <ul><li>Montážní deník</li><li>Pracovní skupiny</li><li>Docházka</li></ul>
+    </article><article class="aud c-soft">
+      <div class="aud-media" aria-hidden="true"><div class="mini"><div class="m-head">Zakázka #1042 <span class="m-pill ok">Hotovo</span></div><div class="m-line m-pop" style="--d:.2s"><span>Filtr kotle</span><em>1 ks</em></div><div class="m-line m-pop" style="--d:.35s"><span>Těsnění</span><em>2 ks</em></div><div class="m-line m-pop" style="--d:.5s"><span>Revizní zpráva</span><em>PDF</em></div></div></div>
+      <h3>Servisní firmy</h3><p>Historie každé zakázky, použitý materiál i kontroly na jednom místě.</p>
+      <ul><li>Servisní deník</li><li>Materiál</li><li>Dokumenty</li></ul>
+    </article><article class="aud c-white">
+      <div class="aud-media" aria-hidden="true"><div class="mini"><div class="m-head">Průběh stavby <span class="m-pill">64 % hotovo</span></div><div class="m-chart"><i style="--h:22%;--d:0.10s"></i><i style="--h:34%;--d:0.18s"></i><i style="--h:30%;--d:0.26s"></i><i style="--h:48%;--d:0.34s"></i><i style="--h:56%;--d:0.42s"></i><i style="--h:52%;--d:0.50s"></i><i style="--h:70%;--d:0.58s"></i><i style="--h:82%;--d:0.66s"></i></div></div></div>
+      <h3>Developeři a investoři</h3><p>Vidíte průběh stavby online, bez telefonátů a čekání na reporty.</p>
+      <ul><li>Přístup pro investora</li><li>Statistiky</li><li>Export PDF</li></ul>
+    </article><article class="aud c-yellow">
+      <div class="aud-media" aria-hidden="true"><div class="mini"><div class="m-head">Kontrolní den <span class="m-pill">12. 11.</span></div><div class="m-chk m-pop done" style="--d:0.2s"><span class="m-box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Výztuž stropu</div><div class="m-chk m-pop done" style="--d:0.35s"><span class="m-box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Hydroizolace</div><div class="m-sig m-pop" style="--d:.5s"><svg viewBox="0 0 220 56" aria-hidden="true"><path d="M6 40c14-22 22-30 28-24s-10 26 0 26 18-30 26-28-2 22 8 22 14-18 22-18 4 14 14 14 16-12 30-14 40 4 74-2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span class="m-pill ok">Podepsáno</span></div></div></div>
+      <h3>Technický dozor</h3><p>Kontrolní dny a podpisy přímo v deníku, s platností podle zákona.</p>
+      <ul><li>Kvalifikovaný podpis</li><li>Upozornění</li><li>Archiv</li></ul>
+    </article></div></div>
+  </div>
+</section>
+
 <section class="pricing" id="cenik" data-period="yearly" aria-labelledby="cenik-title">
   <h2 class="h-section" id="cenik-title">Ceník</h2>
   <div class="switch" role="group" aria-label="Způsob platby">
@@ -173,6 +252,29 @@
     <a href="mailto:podpora@buldo.cz">podpora@buldo.cz</a>
   </div>
   <p class="compare-note">Ceny jsou uvedeny za uživatele za měsíc, Profi+ celkem za měsíc pro 40-100 uživatelů. Programování na míru 1000 Kč / hod.</p>
+</section>
+
+<section class="refs" id="reference" aria-labelledby="refs-title">
+  <h2 class="h-section" id="refs-title">Staví s námi stovky firem</h2>
+  <p class="refs-lead">Od menších týmů až po firmy, které řídí desítky projektů najednou.</p>
+  <div class="refs-stage" aria-roledescription="karusel" aria-label="Reference zákazníků"><figure class="quote" data-i="0">
+      <div class="quote-stars" aria-hidden="true">★★★★★</div>
+      <blockquote>„Musíme uznat, že nás aplikace pro řízení staveb Buldo.cz příjemně překvapila. Ušetřila nám spoustu času i práce a zlepšila komunikaci s týmem i zákazníky.“</blockquote>
+      <figcaption><span class="avatar">MK</span><span><b>Ing. Miroslav Kunca</b><small>CEO</small></span></figcaption>
+    </figure><figure class="quote" data-i="1">
+      <div class="quote-stars" aria-hidden="true">★★★★★</div>
+      <blockquote>„Používáme na zakázku vytvořený Montážní deník VEKRA. Máme díky němu kompletní digitální přehled o montážích a informace s montážními četami nám konečně tečou bez zádrhelů.“</blockquote>
+      <figcaption><span class="avatar">JV</span><span><b>Jakub Veselý DiS.</b><small>Manažer vnitřních procesů a plánování montáží, VEKRA</small></span></figcaption>
+    </figure><figure class="quote" data-i="2">
+      <div class="quote-stars" aria-hidden="true">★★★★★</div>
+      <blockquote>„Hledali jsme moderní a účinný nástroj pro správu a dokumentaci našich stavebních projektů. Rychle vidíme, jak zakázky postupují, a lépe se koordinujeme.“</blockquote>
+      <figcaption><span class="avatar">JŠ</span><span><b>Jiří Šimáček</b><small>jednatel společnosti</small></span></figcaption>
+    </figure></div>
+  <div class="refs-arrows"><button type="button" class="r-prev" aria-label="Předchozí reference">‹</button><span class="refs-count" aria-live="polite">1 / 3</span><button type="button" class="r-next" aria-label="Další reference">›</button></div>
+  <div class="refs-logos" aria-hidden="true">
+    <div class="marquee"><div class="marquee-track"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"></div></div>
+    <div class="marquee reverse"><div class="marquee-track"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"><img src="assets/img/logo-klient-11.png" alt="" loading="lazy"><img src="assets/img/logo-klient-10.png" alt="" loading="lazy"><img src="assets/img/logo-klient-9.png" alt="" loading="lazy"><img src="assets/img/logo-klient-8.png" alt="" loading="lazy"><img src="assets/img/logo-klient-7.png" alt="" loading="lazy"><img src="assets/img/logo-klient-6.png" alt="" loading="lazy"><img src="assets/img/logo-klient-5.png" alt="" loading="lazy"><img src="assets/img/logo-klient-4.png" alt="" loading="lazy"><img src="assets/img/logo-klient-3.png" alt="" loading="lazy"><img src="assets/img/logo-klient-2.png" alt="" loading="lazy"><img src="assets/img/logo-klient-1.png" alt="" loading="lazy"><img src="assets/img/logo-klient.png" alt="" loading="lazy"></div></div>
+  </div>
 </section>
 
 <section class="articles" aria-labelledby="clanky-title">
@@ -227,6 +329,7 @@
     </div>
   </div>
 </footer>
-<script src="assets/js/main.js?v=202611031956" defer></script>
+<script src="assets/js/main.js?v=202611301611" defer></script>
+<script src="assets/js/sekce.js?v=202611301611" defer></script>
 </body>
 </html>

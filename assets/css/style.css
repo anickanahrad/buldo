@@ -150,7 +150,7 @@ video::-webkit-media-controls { display: none !important; }
 .control { z-index: 2; position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 108px 0 100px; pointer-events: none; }
 .control > * { pointer-events: auto; }
 .scene-t2 { opacity: 0; }
-.control-fit { position: relative; width: 860px; height: calc(560px * var(--s, 1)); margin-top: 40px; }
+.control-fit { flex: none; position: relative; width: 860px; height: calc(560px * var(--s, 1)); margin-top: 40px; }
 .control-stage { position: absolute; left: 50%; top: 0; width: 860px; height: 560px; transform: translateX(-50%) scale(var(--s, 1)); transform-origin: top center; }
 .control-phone { position: absolute; left: 50%; top: 22px; width: 263px; height: auto; margin-left: -131.5px; }
 .notif { position: absolute; opacity: 0; line-height: 0; }
@@ -159,7 +159,7 @@ video::-webkit-media-controls { display: none !important; }
 .n2 { left: -121px; top: 146px; }
 .n3 { left: 530px; top: 290px; }
 .n4 { left: -13px; top: 434px; }
-.scene-cta { margin-top: 28px; opacity: 0; }
+.scene-cta { flex: none; margin-top: 28px; opacity: 0; }
 /* bez JS nebo s omezeným pohybem: obě části pod sebou, bez připnutí */
 .no-scene .scene { height: auto; }
 .no-scene .scene-sticky { position: relative; height: auto; min-height: 0; overflow: visible; }
