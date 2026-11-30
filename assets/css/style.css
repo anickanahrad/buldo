@@ -154,11 +154,11 @@ video::-webkit-media-controls { display: none !important; }
 .control-stage { position: absolute; left: 50%; top: 0; width: 860px; height: 560px; transform: translateX(-50%) scale(var(--s, 1)); transform-origin: top center; }
 .control-phone { position: absolute; left: 50%; top: 22px; width: 263px; height: auto; margin-left: -131.5px; }
 .notif { position: absolute; opacity: 0; line-height: 0; }
-.notif img { display: block; width: auto; height: 78px; max-width: none; filter: drop-shadow(1px 1px 1.5px rgba(0,0,0,.06)) drop-shadow(4px 4px 4px rgba(0,0,0,.05)) drop-shadow(9px 9px 8px rgba(0,0,0,.035)) drop-shadow(17px 16px 10px rgba(0,0,0,.02)); }
+.notif img { display: block; width: auto; height: 92px; max-width: none; filter: drop-shadow(1px 1px 1.5px rgba(0,0,0,.06)) drop-shadow(4px 4px 4px rgba(0,0,0,.05)) drop-shadow(9px 9px 8px rgba(0,0,0,.035)) drop-shadow(17px 16px 10px rgba(0,0,0,.02)); }
 .n1 { left: 375px; top: 2px; }
-.n2 { left: -121px; top: 146px; }
+.n2 { left: -185px; top: 146px; }
 .n3 { left: 530px; top: 290px; }
-.n4 { left: -13px; top: 434px; }
+.n4 { left: -72px; top: 434px; }
 .scene-cta { flex: none; margin-top: clamp(14px, calc((100vh - 700px) / 7), 28px); opacity: 0; }
 /* bez JS nebo s omezeným pohybem: obě části pod sebou, bez připnutí */
 .no-scene .scene { height: auto; }
@@ -486,7 +486,7 @@ video::-webkit-media-controls { display: none !important; }
   .control-fit { width: 360px; }
   .control-stage { width: 360px; }
   .control-phone { top: 30px; }
-  .notif img { height: 64px; }
+  .notif img { height: 72px; }
   .n1 { left: auto; right: 0; top: 10px; } .n2 { left: 0; top: 160px; } .n3 { left: auto; right: 0; top: 310px; } .n4 { left: 0; top: 460px; }
   /* mobil: video nahoře, pod ním vodorovně posuvný pruh záložek a popis vybrané funkce */
   .features-box { aspect-ratio: auto; display: flex; flex-direction: column; padding: 24px 0 28px; }
