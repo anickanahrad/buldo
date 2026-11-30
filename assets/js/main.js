@@ -106,7 +106,7 @@
           + parseFloat(getComputedStyle(fit).marginTop) + cta.offsetHeight + parseFloat(getComputedStyle(cta).marginTop);
         const availH = Math.max(window.innerHeight, 640) - used;
         const availW = window.innerWidth - (mobile ? 24 : 40);
-        const s = clamp(Math.min(availH / 560, availW / (mobile ? 360 : 860)), mobile ? .55 : .6, mobile ? 1 : 1.12);
+        const s = clamp(Math.min(availH / 560, availW / (mobile ? 360 : 860)), mobile ? .7 : .76, mobile ? 1 : 1.12);
         fit.style.setProperty('--s', s.toFixed(3));
         // výchozí pozice bez transformací
         items.forEach(el => (el.style.transform = 'none'));
