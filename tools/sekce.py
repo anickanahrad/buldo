@@ -14,7 +14,6 @@ def hero_slider(header_html, star, register, marquee_html):
     </div>
   </div>
   <div class="hero-slide hero-buldok" data-slide="1" role="group" aria-roledescription="snímek" aria-label="2 ze 2" aria-hidden="true">
-    <div class="buldok-glow" aria-hidden="true"></div>
     <div class="buldok-visual" aria-hidden="true">
       <picture class="buldok-photo"><source media="(max-width: 960px)" srcset="assets/img/buldok-sm.jpg"><img src="assets/img/buldok.jpg" alt="" width="1000" height="908" loading="lazy" decoding="async"></picture>
     </div>
